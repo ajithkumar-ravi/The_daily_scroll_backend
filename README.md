@@ -22,12 +22,8 @@ Make sure you have the following installed on your machine:
 
 You need to set up the environment variables before running the application.
 
-1. Ensure the `.env` file is present in the root of the `The_daily_scroll_backend` directory.
-2. The `.env` file should contain your database connection string and any other required secrets.
-   ```env
-   DATABASE_URL=postgres://user:password@localhost:5432/thedailyscroll
-   PORT=5000
-   ```
+1. Ensure the `.env` file is present in the NEWS_API_KEY=a613dfbb0d744c****************** like this.
+2. You can get this api for https://newsapi.org/.
 
 ## Installation
 
