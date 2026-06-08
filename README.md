@@ -38,13 +38,6 @@ You need to set up the environment variables before running the application.
 
 *(Note: If you receive a warning about ignored build scripts during installation, you can run `pnpm approve-builds` followed by `pnpm install` to allow tools like `esbuild` to download their required binaries).*
 
-## Database Setup
-
-Before starting the server, ensure your database is up to date:
-1. Push the Drizzle schema to your PostgreSQL database:
-   ```bash
-   pnpm run db:push
-   ```
 
 ## Running the Application
 
