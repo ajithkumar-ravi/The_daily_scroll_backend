@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "buildCommand": "node ./build.mjs",
+  "outputDirectory": ".",
+  "functions": {
+    "api/handler.js": {
+      "memory": 512,
+      "maxDuration": 10
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/api/handler.js"
+    }
+  ]
+}
