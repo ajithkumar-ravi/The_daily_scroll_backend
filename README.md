@@ -1,6 +1,6 @@
 # The Daily Scroll - Backend
 
-This is the backend API service for **The Daily Scroll** application. It is a standalone Node.js and Express project built with TypeScript, featuring a PostgreSQL database connected via Drizzle ORM.
+This is the backend API service for **The Daily Scroll** application. It is a standalone Node.js and Express project built with TypeScript, featuring a PostgreSQL database connected via Drizzle ORM. 
 
 ## Architecture
 
